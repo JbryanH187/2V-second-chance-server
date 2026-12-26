@@ -1,0 +1,1451 @@
+[
+  {
+    "slug": "apple-iphone-11",
+    "category": "phones",
+    "brand": "Apple",
+    "model": "iPhone 11",
+    "releaseYear": 2019,
+    "newPriceMxn": 12999,
+    "wikimediaQuery": "Apple iPhone 11"
+  },
+  {
+    "slug": "apple-iphone-12",
+    "category": "phones",
+    "brand": "Apple",
+    "model": "iPhone 12",
+    "releaseYear": 2020,
+    "newPriceMxn": 15999,
+    "wikimediaQuery": "Apple iPhone 12"
+  },
+  {
+    "slug": "apple-iphone-13",
+    "category": "phones",
+    "brand": "Apple",
+    "model": "iPhone 13",
+    "releaseYear": 2021,
+    "newPriceMxn": 17999,
+    "wikimediaQuery": "Apple iPhone 13"
+  },
+  {
+    "slug": "apple-iphone-14",
+    "category": "phones",
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "releaseYear": 2022,
+    "newPriceMxn": 19499,
+    "wikimediaQuery": "Apple iPhone 14"
+  },
+  {
+    "slug": "apple-iphone-xr",
+    "category": "phones",
+    "brand": "Apple",
+    "model": "iPhone XR",
+    "releaseYear": 2018,
+    "newPriceMxn": 14999,
+    "wikimediaQuery": "Apple iPhone XR"
+  },
+  {
+    "slug": "samsung-galaxy-s21",
+    "category": "phones",
+    "brand": "Samsung",
+    "model": "Galaxy S21",
+    "releaseYear": 2021,
+    "newPriceMxn": 18999,
+    "wikimediaQuery": "Samsung Galaxy S21"
+  },
+  {
+    "slug": "samsung-galaxy-s23",
+    "category": "phones",
+    "brand": "Samsung",
+    "model": "Galaxy S23",
+    "releaseYear": 2023,
+    "newPriceMxn": 21999,
+    "wikimediaQuery": "Samsung Galaxy S23"
+  },
+  {
+    "slug": "samsung-galaxy-a54",
+    "category": "phones",
+    "brand": "Samsung",
+    "model": "Galaxy A54",
+    "releaseYear": 2023,
+    "newPriceMxn": 9999,
+    "wikimediaQuery": "Samsung Galaxy A54"
+  },
+  {
+    "slug": "samsung-galaxy-z-flip3",
+    "category": "phones",
+    "brand": "Samsung",
+    "model": "Galaxy Z Flip3",
+    "releaseYear": 2021,
+    "newPriceMxn": 23999,
+    "wikimediaQuery": "Samsung Galaxy Z Flip3"
+  },
+  {
+    "slug": "samsung-galaxy-a34",
+    "category": "phones",
+    "brand": "Samsung",
+    "model": "Galaxy A34",
+    "releaseYear": 2023,
+    "newPriceMxn": 7999,
+    "wikimediaQuery": "Samsung Galaxy A34"
+  },
+  {
+    "slug": "xiaomi-redmi-note-12",
+    "category": "phones",
+    "brand": "Xiaomi",
+    "model": "Redmi Note 12",
+    "releaseYear": 2023,
+    "newPriceMxn": 5499,
+    "wikimediaQuery": "Xiaomi Redmi Note 12"
+  },
+  {
+    "slug": "xiaomi-redmi-note-11",
+    "category": "phones",
+    "brand": "Xiaomi",
+    "model": "Redmi Note 11",
+    "releaseYear": 2022,
+    "newPriceMxn": 4999,
+    "wikimediaQuery": "Xiaomi Redmi Note 11"
+  },
+  {
+    "slug": "motorola-razr-40",
+    "category": "phones",
+    "brand": "Motorola",
+    "model": "Razr 40",
+    "releaseYear": 2023,
+    "newPriceMxn": 15999,
+    "wikimediaQuery": "Motorola Razr 40"
+  },
+  {
+    "slug": "google-pixel-6",
+    "category": "phones",
+    "brand": "Google",
+    "model": "Pixel 6",
+    "releaseYear": 2021,
+    "newPriceMxn": 10999,
+    "wikimediaQuery": "Google Pixel 6 smartphone"
+  },
+  {
+    "slug": "google-pixel-7a",
+    "category": "phones",
+    "brand": "Google",
+    "model": "Pixel 7a",
+    "releaseYear": 2023,
+    "newPriceMxn": 9999,
+    "wikimediaQuery": "Google Pixel 7a smartphone"
+  },
+  {
+    "slug": "google-pixel-5",
+    "category": "phones",
+    "brand": "Google",
+    "model": "Pixel 5",
+    "releaseYear": 2020,
+    "newPriceMxn": 11999,
+    "wikimediaQuery": "Google Pixel 5 smartphone"
+  },
+  {
+    "slug": "huawei-p30-lite",
+    "category": "phones",
+    "brand": "Huawei",
+    "model": "P30 Lite",
+    "releaseYear": 2019,
+    "newPriceMxn": 6999,
+    "wikimediaQuery": "Huawei P30 Lite"
+  },
+  {
+    "slug": "google-pixel-4a",
+    "category": "phones",
+    "brand": "Google",
+    "model": "Pixel 4a",
+    "releaseYear": 2020,
+    "newPriceMxn": 7999,
+    "wikimediaQuery": "Google Pixel 4a"
+  },
+  {
+    "slug": "google-pixel-8",
+    "category": "phones",
+    "brand": "Google",
+    "model": "Pixel 8",
+    "releaseYear": 2023,
+    "newPriceMxn": 15999,
+    "wikimediaQuery": "Google Pixel 8"
+  },
+  {
+    "slug": "sony-xperia-1-ii",
+    "category": "phones",
+    "brand": "Sony",
+    "model": "Xperia 1 II",
+    "releaseYear": 2020,
+    "newPriceMxn": 24999,
+    "wikimediaQuery": "Sony Xperia 1 II"
+  },
+  {
+    "slug": "huawei-p20-pro",
+    "category": "phones",
+    "brand": "Huawei",
+    "model": "P20 Pro",
+    "releaseYear": 2018,
+    "newPriceMxn": 16999,
+    "wikimediaQuery": "Huawei P20 Pro"
+  },
+  {
+    "slug": "huawei-mate-20-pro",
+    "category": "phones",
+    "brand": "Huawei",
+    "model": "Mate 20 Pro",
+    "releaseYear": 2018,
+    "newPriceMxn": 18999,
+    "wikimediaQuery": "Huawei Mate 20 Pro"
+  },
+  {
+    "slug": "apple-macbook-air-m1",
+    "category": "laptops",
+    "brand": "Apple",
+    "model": "MacBook Air M1",
+    "releaseYear": 2020,
+    "newPriceMxn": 21999,
+    "wikimediaQuery": "MacBook Air M1 2020"
+  },
+  {
+    "slug": "apple-macbook-air-m2",
+    "category": "laptops",
+    "brand": "Apple",
+    "model": "MacBook Air M2",
+    "releaseYear": 2022,
+    "newPriceMxn": 26999,
+    "wikimediaQuery": "MacBook Air M2 2022"
+  },
+  {
+    "slug": "apple-macbook-pro-13-m1",
+    "category": "laptops",
+    "brand": "Apple",
+    "model": "MacBook Pro 13 M1",
+    "releaseYear": 2020,
+    "newPriceMxn": 29999,
+    "wikimediaQuery": "MacBook Pro 13 M1"
+  },
+  {
+    "slug": "lenovo-thinkpad-t480",
+    "category": "laptops",
+    "brand": "Lenovo",
+    "model": "ThinkPad T480",
+    "releaseYear": 2018,
+    "newPriceMxn": 24999,
+    "wikimediaQuery": "Lenovo ThinkPad T480"
+  },
+  {
+    "slug": "lenovo-thinkpad-x1-carbon-gen-9",
+    "category": "laptops",
+    "brand": "Lenovo",
+    "model": "ThinkPad X1 Carbon Gen 9",
+    "releaseYear": 2021,
+    "newPriceMxn": 39999,
+    "wikimediaQuery": "ThinkPad X1 Carbon Gen 9"
+  },
+  {
+    "slug": "lenovo-legion-5",
+    "category": "laptops",
+    "brand": "Lenovo",
+    "model": "Legion 5",
+    "releaseYear": 2021,
+    "newPriceMxn": 26999,
+    "wikimediaQuery": "Lenovo Legion 5"
+  },
+  {
+    "slug": "dell-xps-13-9310",
+    "category": "laptops",
+    "brand": "Dell",
+    "model": "XPS 13 9310",
+    "releaseYear": 2020,
+    "newPriceMxn": 31999,
+    "wikimediaQuery": "Dell XPS 13 9310"
+  },
+  {
+    "slug": "dell-inspiron-15-3000",
+    "category": "laptops",
+    "brand": "Dell",
+    "model": "Inspiron 15 3000",
+    "releaseYear": 2021,
+    "newPriceMxn": 10999,
+    "wikimediaQuery": "Dell Inspiron 15 3000"
+  },
+  {
+    "slug": "hp-pavilion-15",
+    "category": "laptops",
+    "brand": "HP",
+    "model": "Pavilion 15",
+    "releaseYear": 2021,
+    "newPriceMxn": 13999,
+    "wikimediaQuery": "HP Pavilion 15"
+  },
+  {
+    "slug": "hp-envy-x360",
+    "category": "laptops",
+    "brand": "HP",
+    "model": "Envy x360",
+    "releaseYear": 2021,
+    "newPriceMxn": 18999,
+    "wikimediaQuery": "HP Envy x360"
+  },
+  {
+    "slug": "asus-rog-zephyrus-g14",
+    "category": "laptops",
+    "brand": "ASUS",
+    "model": "ROG Zephyrus G14",
+    "releaseYear": 2021,
+    "newPriceMxn": 33999,
+    "wikimediaQuery": "ASUS ROG Zephyrus G14"
+  },
+  {
+    "slug": "asus-vivobook-15",
+    "category": "laptops",
+    "brand": "ASUS",
+    "model": "VivoBook 15",
+    "releaseYear": 2021,
+    "newPriceMxn": 10999,
+    "wikimediaQuery": "ASUS VivoBook 15"
+  },
+  {
+    "slug": "acer-swift-3",
+    "category": "laptops",
+    "brand": "Acer",
+    "model": "Swift 3",
+    "releaseYear": 2021,
+    "newPriceMxn": 14999,
+    "wikimediaQuery": "Acer Swift 3"
+  },
+  {
+    "slug": "acer-nitro-5",
+    "category": "laptops",
+    "brand": "Acer",
+    "model": "Nitro 5",
+    "releaseYear": 2021,
+    "newPriceMxn": 20999,
+    "wikimediaQuery": "Acer Nitro 5"
+  },
+  {
+    "slug": "apple-macbook-12",
+    "category": "laptops",
+    "brand": "Apple",
+    "model": "MacBook 12",
+    "releaseYear": 2017,
+    "newPriceMxn": 24999,
+    "wikimediaQuery": "MacBook 12-inch 2017"
+  },
+  {
+    "slug": "lenovo-thinkpad-t460",
+    "category": "laptops",
+    "brand": "Lenovo",
+    "model": "ThinkPad T460",
+    "releaseYear": 2016,
+    "newPriceMxn": 21999,
+    "wikimediaQuery": "Lenovo ThinkPad T460"
+  },
+  {
+    "slug": "lenovo-thinkpad-x230",
+    "category": "laptops",
+    "brand": "Lenovo",
+    "model": "ThinkPad X230",
+    "releaseYear": 2012,
+    "newPriceMxn": 19999,
+    "wikimediaQuery": "Lenovo ThinkPad X230"
+  },
+  {
+    "slug": "lenovo-thinkpad-x240",
+    "category": "laptops",
+    "brand": "Lenovo",
+    "model": "ThinkPad X240",
+    "releaseYear": 2013,
+    "newPriceMxn": 18999,
+    "wikimediaQuery": "Lenovo ThinkPad X240"
+  },
+  {
+    "slug": "dell-latitude-7490",
+    "category": "laptops",
+    "brand": "Dell",
+    "model": "Latitude 7490",
+    "releaseYear": 2018,
+    "newPriceMxn": 29999,
+    "wikimediaQuery": "Dell Latitude 7490"
+  },
+  {
+    "slug": "hp-elitebook-840-g3",
+    "category": "laptops",
+    "brand": "HP",
+    "model": "EliteBook 840 G3",
+    "releaseYear": 2016,
+    "newPriceMxn": 26999,
+    "wikimediaQuery": "HP EliteBook 840 G3"
+  },
+  {
+    "slug": "hp-spectre-x360",
+    "category": "laptops",
+    "brand": "HP",
+    "model": "Spectre x360",
+    "releaseYear": 2016,
+    "newPriceMxn": 27999,
+    "wikimediaQuery": "HP Spectre x360"
+  },
+  {
+    "slug": "asus-zenbook-ux305",
+    "category": "laptops",
+    "brand": "ASUS",
+    "model": "Zenbook UX305",
+    "releaseYear": 2015,
+    "newPriceMxn": 14999,
+    "wikimediaQuery": "ASUS Zenbook UX305"
+  },
+  {
+    "slug": "microsoft-surface-book",
+    "category": "laptops",
+    "brand": "Microsoft",
+    "model": "Surface Book",
+    "releaseYear": 2015,
+    "newPriceMxn": 34999,
+    "wikimediaQuery": "Microsoft Surface Book"
+  },
+  {
+    "slug": "apple-ipad-10",
+    "category": "tablets",
+    "brand": "Apple",
+    "model": "iPad 10",
+    "releaseYear": 2022,
+    "newPriceMxn": 11999,
+    "wikimediaQuery": "iPad 10th generation"
+  },
+  {
+    "slug": "apple-ipad-mini-6",
+    "category": "tablets",
+    "brand": "Apple",
+    "model": "iPad mini 6",
+    "releaseYear": 2021,
+    "newPriceMxn": 12999,
+    "wikimediaQuery": "iPad mini 6th generation"
+  },
+  {
+    "slug": "samsung-galaxy-tab-s7",
+    "category": "tablets",
+    "brand": "Samsung",
+    "model": "Galaxy Tab S7",
+    "releaseYear": 2020,
+    "newPriceMxn": 16999,
+    "wikimediaQuery": "Samsung Galaxy Tab S7"
+  },
+  {
+    "slug": "samsung-galaxy-tab-s8",
+    "category": "tablets",
+    "brand": "Samsung",
+    "model": "Galaxy Tab S8",
+    "releaseYear": 2022,
+    "newPriceMxn": 17999,
+    "wikimediaQuery": "Samsung Galaxy Tab S8"
+  },
+  {
+    "slug": "samsung-galaxy-tab-a8",
+    "category": "tablets",
+    "brand": "Samsung",
+    "model": "Galaxy Tab A8",
+    "releaseYear": 2021,
+    "newPriceMxn": 5499,
+    "wikimediaQuery": "Samsung Galaxy Tab A8"
+  },
+  {
+    "slug": "samsung-galaxy-tab-s6-lite",
+    "category": "tablets",
+    "brand": "Samsung",
+    "model": "Galaxy Tab S6 Lite",
+    "releaseYear": 2020,
+    "newPriceMxn": 7999,
+    "wikimediaQuery": "Samsung Galaxy Tab S6 Lite"
+  },
+  {
+    "slug": "huawei-matepad-11",
+    "category": "tablets",
+    "brand": "Huawei",
+    "model": "MatePad 11",
+    "releaseYear": 2021,
+    "newPriceMxn": 6999,
+    "wikimediaQuery": "Huawei MatePad 11"
+  },
+  {
+    "slug": "apple-ipad-pro-12-9",
+    "category": "tablets",
+    "brand": "Apple",
+    "model": "iPad Pro 12.9",
+    "releaseYear": 2018,
+    "newPriceMxn": 24999,
+    "wikimediaQuery": "iPad Pro 12.9-inch 2018"
+  },
+  {
+    "slug": "apple-ipad-air-2",
+    "category": "tablets",
+    "brand": "Apple",
+    "model": "iPad Air 2",
+    "releaseYear": 2014,
+    "newPriceMxn": 10999,
+    "wikimediaQuery": "Apple iPad Air 2"
+  },
+  {
+    "slug": "apple-ipad-2",
+    "category": "tablets",
+    "brand": "Apple",
+    "model": "iPad 2",
+    "releaseYear": 2011,
+    "newPriceMxn": 8999,
+    "wikimediaQuery": "Apple iPad 2"
+  },
+  {
+    "slug": "samsung-galaxy-tab-a-10-1",
+    "category": "tablets",
+    "brand": "Samsung",
+    "model": "Galaxy Tab A 10.1",
+    "releaseYear": 2019,
+    "newPriceMxn": 5999,
+    "wikimediaQuery": "Samsung Galaxy Tab A 10.1"
+  },
+  {
+    "slug": "google-nexus-7",
+    "category": "tablets",
+    "brand": "Google",
+    "model": "Nexus 7",
+    "releaseYear": 2013,
+    "newPriceMxn": 4999,
+    "wikimediaQuery": "Google Nexus 7"
+  },
+  {
+    "slug": "amazon-kindle-paperwhite",
+    "category": "tablets",
+    "brand": "Amazon",
+    "model": "Kindle Paperwhite",
+    "releaseYear": 2018,
+    "newPriceMxn": 2699,
+    "wikimediaQuery": "Amazon Kindle Paperwhite"
+  },
+  {
+    "slug": "amazon-fire-hd-8",
+    "category": "tablets",
+    "brand": "Amazon",
+    "model": "Fire HD 8",
+    "releaseYear": 2020,
+    "newPriceMxn": 2199,
+    "wikimediaQuery": "Amazon Fire HD 8"
+  },
+  {
+    "slug": "sony-playstation-5",
+    "category": "consoles",
+    "brand": "Sony",
+    "model": "PlayStation 5",
+    "releaseYear": 2020,
+    "newPriceMxn": 11999,
+    "wikimediaQuery": "PlayStation 5 console"
+  },
+  {
+    "slug": "sony-playstation-4-slim",
+    "category": "consoles",
+    "brand": "Sony",
+    "model": "PlayStation 4 Slim",
+    "releaseYear": 2016,
+    "newPriceMxn": 7999,
+    "wikimediaQuery": "PlayStation 4 Slim"
+  },
+  {
+    "slug": "sony-playstation-4-pro",
+    "category": "consoles",
+    "brand": "Sony",
+    "model": "PlayStation 4 Pro",
+    "releaseYear": 2016,
+    "newPriceMxn": 9999,
+    "wikimediaQuery": "PlayStation 4 Pro"
+  },
+  {
+    "slug": "sony-dualsense",
+    "category": "consoles",
+    "brand": "Sony",
+    "model": "DualSense",
+    "releaseYear": 2020,
+    "newPriceMxn": 1799,
+    "wikimediaQuery": "DualSense controller"
+  },
+  {
+    "slug": "microsoft-xbox-series-x",
+    "category": "consoles",
+    "brand": "Microsoft",
+    "model": "Xbox Series X",
+    "releaseYear": 2020,
+    "newPriceMxn": 11999,
+    "wikimediaQuery": "Microsoft Xbox Series X"
+  },
+  {
+    "slug": "microsoft-xbox-series-s",
+    "category": "consoles",
+    "brand": "Microsoft",
+    "model": "Xbox Series S",
+    "releaseYear": 2020,
+    "newPriceMxn": 7499,
+    "wikimediaQuery": "Microsoft Xbox Series S"
+  },
+  {
+    "slug": "microsoft-xbox-one-s",
+    "category": "consoles",
+    "brand": "Microsoft",
+    "model": "Xbox One S",
+    "releaseYear": 2016,
+    "newPriceMxn": 6999,
+    "wikimediaQuery": "Microsoft Xbox One S"
+  },
+  {
+    "slug": "microsoft-xbox-one-x",
+    "category": "consoles",
+    "brand": "Microsoft",
+    "model": "Xbox One X",
+    "releaseYear": 2017,
+    "newPriceMxn": 9999,
+    "wikimediaQuery": "Microsoft Xbox One X"
+  },
+  {
+    "slug": "nintendo-switch",
+    "category": "consoles",
+    "brand": "Nintendo",
+    "model": "Switch",
+    "releaseYear": 2017,
+    "newPriceMxn": 7499,
+    "wikimediaQuery": "Nintendo Switch console"
+  },
+  {
+    "slug": "nintendo-switch-oled",
+    "category": "consoles",
+    "brand": "Nintendo",
+    "model": "Switch OLED",
+    "releaseYear": 2021,
+    "newPriceMxn": 8999,
+    "wikimediaQuery": "Nintendo Switch OLED"
+  },
+  {
+    "slug": "nintendo-switch-lite",
+    "category": "consoles",
+    "brand": "Nintendo",
+    "model": "Switch Lite",
+    "releaseYear": 2019,
+    "newPriceMxn": 5299,
+    "wikimediaQuery": "Nintendo Switch Lite"
+  },
+  {
+    "slug": "nintendo-wii-u",
+    "category": "consoles",
+    "brand": "Nintendo",
+    "model": "Wii U",
+    "releaseYear": 2012,
+    "newPriceMxn": 6999,
+    "wikimediaQuery": "Nintendo Wii U"
+  },
+  {
+    "slug": "nintendo-3ds-xl",
+    "category": "consoles",
+    "brand": "Nintendo",
+    "model": "3DS XL",
+    "releaseYear": 2012,
+    "newPriceMxn": 3999,
+    "wikimediaQuery": "New Nintendo 3DS XL"
+  },
+  {
+    "slug": "sega-mega-drive-mini",
+    "category": "consoles",
+    "brand": "Sega",
+    "model": "Mega Drive Mini",
+    "releaseYear": 2019,
+    "newPriceMxn": 1999,
+    "wikimediaQuery": "Sega Mega Drive Mini"
+  },
+  {
+    "slug": "sony-playstation-portable",
+    "category": "consoles",
+    "brand": "Sony",
+    "model": "PlayStation Portable",
+    "releaseYear": 2004,
+    "newPriceMxn": 3999,
+    "wikimediaQuery": "PlayStation Portable PSP"
+  },
+  {
+    "slug": "microsoft-kinect",
+    "category": "consoles",
+    "brand": "Microsoft",
+    "model": "Kinect",
+    "releaseYear": 2010,
+    "newPriceMxn": 1599,
+    "wikimediaQuery": "Microsoft Kinect"
+  },
+  {
+    "slug": "sega-dreamcast",
+    "category": "consoles",
+    "brand": "Sega",
+    "model": "Dreamcast",
+    "releaseYear": 1999,
+    "newPriceMxn": 3999,
+    "wikimediaQuery": "Sega Dreamcast"
+  },
+  {
+    "slug": "atari-2600",
+    "category": "consoles",
+    "brand": "Atari",
+    "model": "2600",
+    "releaseYear": 1977,
+    "newPriceMxn": 2999,
+    "wikimediaQuery": "Atari 2600"
+  },
+  {
+    "slug": "htc-vive",
+    "category": "consoles",
+    "brand": "HTC",
+    "model": "Vive",
+    "releaseYear": 2016,
+    "newPriceMxn": 14999,
+    "wikimediaQuery": "HTC Vive headset"
+  },
+  {
+    "slug": "sony-wh-1000xm4",
+    "category": "audio",
+    "brand": "Sony",
+    "model": "WH-1000XM4",
+    "releaseYear": 2020,
+    "newPriceMxn": 6999,
+    "wikimediaQuery": "Sony WH-1000XM4"
+  },
+  {
+    "slug": "sony-wh-1000xm5",
+    "category": "audio",
+    "brand": "Sony",
+    "model": "WH-1000XM5",
+    "releaseYear": 2022,
+    "newPriceMxn": 8499,
+    "wikimediaQuery": "Sony WH-1000XM5"
+  },
+  {
+    "slug": "sony-wf-1000xm4",
+    "category": "audio",
+    "brand": "Sony",
+    "model": "WF-1000XM4",
+    "releaseYear": 2021,
+    "newPriceMxn": 5999,
+    "wikimediaQuery": "Sony WF-1000XM4"
+  },
+  {
+    "slug": "apple-airpods-pro",
+    "category": "audio",
+    "brand": "Apple",
+    "model": "AirPods Pro",
+    "releaseYear": 2019,
+    "newPriceMxn": 4999,
+    "wikimediaQuery": "AirPods Pro"
+  },
+  {
+    "slug": "apple-airpods-3",
+    "category": "audio",
+    "brand": "Apple",
+    "model": "AirPods 3",
+    "releaseYear": 2021,
+    "newPriceMxn": 3999,
+    "wikimediaQuery": "AirPods 3rd generation"
+  },
+  {
+    "slug": "apple-airpods-max",
+    "category": "audio",
+    "brand": "Apple",
+    "model": "AirPods Max",
+    "releaseYear": 2020,
+    "newPriceMxn": 10999,
+    "wikimediaQuery": "Apple AirPods Max"
+  },
+  {
+    "slug": "bose-quietcomfort-35-ii",
+    "category": "audio",
+    "brand": "Bose",
+    "model": "QuietComfort 35 II",
+    "releaseYear": 2017,
+    "newPriceMxn": 5999,
+    "wikimediaQuery": "Bose QuietComfort 35 II"
+  },
+  {
+    "slug": "jbl-charge-4",
+    "category": "audio",
+    "brand": "JBL",
+    "model": "Charge 4",
+    "releaseYear": 2018,
+    "newPriceMxn": 2999,
+    "wikimediaQuery": "JBL Charge 4"
+  },
+  {
+    "slug": "jbl-xtreme-3",
+    "category": "audio",
+    "brand": "JBL",
+    "model": "Xtreme 3",
+    "releaseYear": 2020,
+    "newPriceMxn": 5499,
+    "wikimediaQuery": "JBL Xtreme 3"
+  },
+  {
+    "slug": "samsung-galaxy-buds2",
+    "category": "audio",
+    "brand": "Samsung",
+    "model": "Galaxy Buds2",
+    "releaseYear": 2021,
+    "newPriceMxn": 2499,
+    "wikimediaQuery": "Samsung Galaxy Buds2"
+  },
+  {
+    "slug": "google-nest-mini",
+    "category": "audio",
+    "brand": "Google",
+    "model": "Nest Mini",
+    "releaseYear": 2019,
+    "newPriceMxn": 1099,
+    "wikimediaQuery": "Google Nest Mini speaker"
+  },
+  {
+    "slug": "anker-soundcore-life-q30",
+    "category": "audio",
+    "brand": "Anker",
+    "model": "Soundcore Life Q30",
+    "releaseYear": 2020,
+    "newPriceMxn": 1599,
+    "wikimediaQuery": "Anker Soundcore Life Q30"
+  },
+  {
+    "slug": "sony-wh-ch510",
+    "category": "audio",
+    "brand": "Sony",
+    "model": "WH-CH510",
+    "releaseYear": 2020,
+    "newPriceMxn": 899,
+    "wikimediaQuery": "Sony WH-CH510"
+  },
+  {
+    "slug": "apple-earpods",
+    "category": "audio",
+    "brand": "Apple",
+    "model": "EarPods",
+    "releaseYear": 2016,
+    "newPriceMxn": 499,
+    "wikimediaQuery": "Apple EarPods"
+  },
+  {
+    "slug": "apple-homepod",
+    "category": "audio",
+    "brand": "Apple",
+    "model": "HomePod",
+    "releaseYear": 2018,
+    "newPriceMxn": 6999,
+    "wikimediaQuery": "Apple HomePod"
+  },
+  {
+    "slug": "bose-quietcomfort-25",
+    "category": "audio",
+    "brand": "Bose",
+    "model": "QuietComfort 25",
+    "releaseYear": 2013,
+    "newPriceMxn": 5499,
+    "wikimediaQuery": "Bose QuietComfort 25"
+  },
+  {
+    "slug": "jbl-flip-4",
+    "category": "audio",
+    "brand": "JBL",
+    "model": "Flip 4",
+    "releaseYear": 2015,
+    "newPriceMxn": 1999,
+    "wikimediaQuery": "JBL Flip 4"
+  },
+  {
+    "slug": "jbl-boombox",
+    "category": "audio",
+    "brand": "JBL",
+    "model": "Boombox",
+    "releaseYear": 2017,
+    "newPriceMxn": 7999,
+    "wikimediaQuery": "JBL Boombox"
+  },
+  {
+    "slug": "sennheiser-hd-650",
+    "category": "audio",
+    "brand": "Sennheiser",
+    "model": "HD 650",
+    "releaseYear": 2003,
+    "newPriceMxn": 7499,
+    "wikimediaQuery": "Sennheiser HD 650"
+  },
+  {
+    "slug": "sonos-one",
+    "category": "audio",
+    "brand": "Sonos",
+    "model": "One",
+    "releaseYear": 2017,
+    "newPriceMxn": 4999,
+    "wikimediaQuery": "Sonos One"
+  },
+  {
+    "slug": "sonos-play-1",
+    "category": "audio",
+    "brand": "Sonos",
+    "model": "Play:1",
+    "releaseYear": 2013,
+    "newPriceMxn": 3999,
+    "wikimediaQuery": "Sonos Play:1"
+  },
+  {
+    "slug": "google-home",
+    "category": "audio",
+    "brand": "Google",
+    "model": "Home",
+    "releaseYear": 2016,
+    "newPriceMxn": 2499,
+    "wikimediaQuery": "Google Home smart speaker"
+  },
+  {
+    "slug": "canon-eos-rebel-t7",
+    "category": "cameras",
+    "brand": "Canon",
+    "model": "EOS Rebel T7",
+    "releaseYear": 2018,
+    "newPriceMxn": 9999,
+    "wikimediaQuery": "Canon EOS 2000D"
+  },
+  {
+    "slug": "canon-eos-m50",
+    "category": "cameras",
+    "brand": "Canon",
+    "model": "EOS M50",
+    "releaseYear": 2018,
+    "newPriceMxn": 13999,
+    "wikimediaQuery": "Canon EOS M50"
+  },
+  {
+    "slug": "canon-eos-r10",
+    "category": "cameras",
+    "brand": "Canon",
+    "model": "EOS R10",
+    "releaseYear": 2022,
+    "newPriceMxn": 24999,
+    "wikimediaQuery": "Canon EOS R10"
+  },
+  {
+    "slug": "canon-eos-90d",
+    "category": "cameras",
+    "brand": "Canon",
+    "model": "EOS 90D",
+    "releaseYear": 2019,
+    "newPriceMxn": 29999,
+    "wikimediaQuery": "Canon EOS 90D"
+  },
+  {
+    "slug": "canon-eos-6d-mark-ii",
+    "category": "cameras",
+    "brand": "Canon",
+    "model": "EOS 6D Mark II",
+    "releaseYear": 2017,
+    "newPriceMxn": 32999,
+    "wikimediaQuery": "Canon EOS 6D Mark II"
+  },
+  {
+    "slug": "nikon-d3500",
+    "category": "cameras",
+    "brand": "Nikon",
+    "model": "D3500",
+    "releaseYear": 2018,
+    "newPriceMxn": 11999,
+    "wikimediaQuery": "Nikon D3500"
+  },
+  {
+    "slug": "nikon-d5600",
+    "category": "cameras",
+    "brand": "Nikon",
+    "model": "D5600",
+    "releaseYear": 2016,
+    "newPriceMxn": 14999,
+    "wikimediaQuery": "Nikon D5600"
+  },
+  {
+    "slug": "nikon-d7500",
+    "category": "cameras",
+    "brand": "Nikon",
+    "model": "D7500",
+    "releaseYear": 2017,
+    "newPriceMxn": 26999,
+    "wikimediaQuery": "Nikon D7500"
+  },
+  {
+    "slug": "fujifilm-x100v",
+    "category": "cameras",
+    "brand": "Fujifilm",
+    "model": "X100V",
+    "releaseYear": 2020,
+    "newPriceMxn": 34999,
+    "wikimediaQuery": "Fujifilm X100V"
+  },
+  {
+    "slug": "fujifilm-x-e4",
+    "category": "cameras",
+    "brand": "Fujifilm",
+    "model": "X-E4",
+    "releaseYear": 2021,
+    "newPriceMxn": 22999,
+    "wikimediaQuery": "Fujifilm X-E4"
+  },
+  {
+    "slug": "sony-zv-1",
+    "category": "cameras",
+    "brand": "Sony",
+    "model": "ZV-1",
+    "releaseYear": 2020,
+    "newPriceMxn": 14999,
+    "wikimediaQuery": "Sony ZV-1 camera"
+  },
+  {
+    "slug": "sony-rx100-vii",
+    "category": "cameras",
+    "brand": "Sony",
+    "model": "RX100 VII",
+    "releaseYear": 2019,
+    "newPriceMxn": 23999,
+    "wikimediaQuery": "Sony RX100 VII"
+  },
+  {
+    "slug": "dji-osmo-action",
+    "category": "cameras",
+    "brand": "DJI",
+    "model": "Osmo Action",
+    "releaseYear": 2019,
+    "newPriceMxn": 5999,
+    "wikimediaQuery": "DJI Osmo Action"
+  },
+  {
+    "slug": "dji-mavic-mini",
+    "category": "cameras",
+    "brand": "DJI",
+    "model": "Mavic Mini",
+    "releaseYear": 2019,
+    "newPriceMxn": 8999,
+    "wikimediaQuery": "DJI Mavic Mini drone"
+  },
+  {
+    "slug": "dji-osmo-pocket",
+    "category": "cameras",
+    "brand": "DJI",
+    "model": "Osmo Pocket",
+    "releaseYear": 2018,
+    "newPriceMxn": 6999,
+    "wikimediaQuery": "DJI Osmo Pocket"
+  },
+  {
+    "slug": "insta360-one-x2",
+    "category": "cameras",
+    "brand": "Insta360",
+    "model": "ONE X2",
+    "releaseYear": 2020,
+    "newPriceMxn": 7999,
+    "wikimediaQuery": "Insta360 ONE X2"
+  },
+  {
+    "slug": "nikon-d750",
+    "category": "cameras",
+    "brand": "Nikon",
+    "model": "D750",
+    "releaseYear": 2014,
+    "newPriceMxn": 29999,
+    "wikimediaQuery": "Nikon D750"
+  },
+  {
+    "slug": "nikon-d3200",
+    "category": "cameras",
+    "brand": "Nikon",
+    "model": "D3200",
+    "releaseYear": 2012,
+    "newPriceMxn": 9999,
+    "wikimediaQuery": "Nikon D3200"
+  },
+  {
+    "slug": "fujifilm-x-t3",
+    "category": "cameras",
+    "brand": "Fujifilm",
+    "model": "X-T3",
+    "releaseYear": 2018,
+    "newPriceMxn": 34999,
+    "wikimediaQuery": "Fujifilm X-T3"
+  },
+  {
+    "slug": "pentax-k-70",
+    "category": "cameras",
+    "brand": "Pentax",
+    "model": "K-70",
+    "releaseYear": 2016,
+    "newPriceMxn": 14999,
+    "wikimediaQuery": "Pentax K-70"
+  },
+  {
+    "slug": "leica-q2",
+    "category": "cameras",
+    "brand": "Leica",
+    "model": "Q2",
+    "releaseYear": 2019,
+    "newPriceMxn": 99999,
+    "wikimediaQuery": "Leica Q2"
+  },
+  {
+    "slug": "ricoh-gr-iii",
+    "category": "cameras",
+    "brand": "Ricoh",
+    "model": "GR III",
+    "releaseYear": 2019,
+    "newPriceMxn": 19999,
+    "wikimediaQuery": "Ricoh GR III"
+  },
+  {
+    "slug": "apple-watch-series-7",
+    "category": "wearables",
+    "brand": "Apple",
+    "model": "Watch Series 7",
+    "releaseYear": 2021,
+    "newPriceMxn": 9499,
+    "wikimediaQuery": "Apple Watch Series 7"
+  },
+  {
+    "slug": "apple-watch-series-8",
+    "category": "wearables",
+    "brand": "Apple",
+    "model": "Watch Series 8",
+    "releaseYear": 2022,
+    "newPriceMxn": 10999,
+    "wikimediaQuery": "Apple Watch Series 8"
+  },
+  {
+    "slug": "samsung-galaxy-watch-active2",
+    "category": "wearables",
+    "brand": "Samsung",
+    "model": "Galaxy Watch Active2",
+    "releaseYear": 2019,
+    "newPriceMxn": 4999,
+    "wikimediaQuery": "Samsung Galaxy Watch Active2"
+  },
+  {
+    "slug": "samsung-galaxy-fit2",
+    "category": "wearables",
+    "brand": "Samsung",
+    "model": "Galaxy Fit2",
+    "releaseYear": 2020,
+    "newPriceMxn": 1299,
+    "wikimediaQuery": "Samsung Galaxy Fit2"
+  },
+  {
+    "slug": "garmin-forerunner-245",
+    "category": "wearables",
+    "brand": "Garmin",
+    "model": "Forerunner 245",
+    "releaseYear": 2019,
+    "newPriceMxn": 6499,
+    "wikimediaQuery": "Garmin Forerunner 245"
+  },
+  {
+    "slug": "garmin-forerunner-55",
+    "category": "wearables",
+    "brand": "Garmin",
+    "model": "Forerunner 55",
+    "releaseYear": 2021,
+    "newPriceMxn": 4499,
+    "wikimediaQuery": "Garmin Forerunner 55"
+  },
+  {
+    "slug": "garmin-fenix-6",
+    "category": "wearables",
+    "brand": "Garmin",
+    "model": "Fenix 6",
+    "releaseYear": 2019,
+    "newPriceMxn": 13999,
+    "wikimediaQuery": "Garmin Fenix 6"
+  },
+  {
+    "slug": "garmin-instinct",
+    "category": "wearables",
+    "brand": "Garmin",
+    "model": "Instinct",
+    "releaseYear": 2018,
+    "newPriceMxn": 5499,
+    "wikimediaQuery": "Garmin Instinct"
+  },
+  {
+    "slug": "fitbit-charge-5",
+    "category": "wearables",
+    "brand": "Fitbit",
+    "model": "Charge 5",
+    "releaseYear": 2021,
+    "newPriceMxn": 3499,
+    "wikimediaQuery": "Fitbit Charge 5"
+  },
+  {
+    "slug": "google-pixel-watch",
+    "category": "wearables",
+    "brand": "Google",
+    "model": "Pixel Watch",
+    "releaseYear": 2022,
+    "newPriceMxn": 6499,
+    "wikimediaQuery": "Google Pixel Watch"
+  },
+  {
+    "slug": "apple-watch-series-3",
+    "category": "wearables",
+    "brand": "Apple",
+    "model": "Watch Series 3",
+    "releaseYear": 2017,
+    "newPriceMxn": 5499,
+    "wikimediaQuery": "Apple Watch Series 3"
+  },
+  {
+    "slug": "apple-watch-series-4",
+    "category": "wearables",
+    "brand": "Apple",
+    "model": "Watch Series 4",
+    "releaseYear": 2018,
+    "newPriceMxn": 8499,
+    "wikimediaQuery": "Apple Watch Series 4"
+  },
+  {
+    "slug": "samsung-gear-s3",
+    "category": "wearables",
+    "brand": "Samsung",
+    "model": "Gear S3",
+    "releaseYear": 2016,
+    "newPriceMxn": 5499,
+    "wikimediaQuery": "Samsung Gear S3"
+  },
+  {
+    "slug": "samsung-galaxy-watch",
+    "category": "wearables",
+    "brand": "Samsung",
+    "model": "Galaxy Watch",
+    "releaseYear": 2018,
+    "newPriceMxn": 6499,
+    "wikimediaQuery": "Samsung Galaxy Watch 2018"
+  },
+  {
+    "slug": "garmin-forerunner-235",
+    "category": "wearables",
+    "brand": "Garmin",
+    "model": "Forerunner 235",
+    "releaseYear": 2015,
+    "newPriceMxn": 5499,
+    "wikimediaQuery": "Garmin Forerunner 235"
+  },
+  {
+    "slug": "fitbit-alta-hr",
+    "category": "wearables",
+    "brand": "Fitbit",
+    "model": "Alta HR",
+    "releaseYear": 2017,
+    "newPriceMxn": 2499,
+    "wikimediaQuery": "Fitbit Alta HR"
+  },
+  {
+    "slug": "xiaomi-mi-band-4",
+    "category": "wearables",
+    "brand": "Xiaomi",
+    "model": "Mi Band 4",
+    "releaseYear": 2019,
+    "newPriceMxn": 699,
+    "wikimediaQuery": "Xiaomi Mi Band 4"
+  },
+  {
+    "slug": "huawei-watch-2",
+    "category": "wearables",
+    "brand": "Huawei",
+    "model": "Watch 2",
+    "releaseYear": 2017,
+    "newPriceMxn": 4999,
+    "wikimediaQuery": "Huawei Watch 2"
+  },
+  {
+    "slug": "motorola-moto-360",
+    "category": "wearables",
+    "brand": "Motorola",
+    "model": "Moto 360",
+    "releaseYear": 2015,
+    "newPriceMxn": 4999,
+    "wikimediaQuery": "Motorola Moto 360"
+  },
+  {
+    "slug": "pebble-time",
+    "category": "wearables",
+    "brand": "Pebble",
+    "model": "Time",
+    "releaseYear": 2015,
+    "newPriceMxn": 3999,
+    "wikimediaQuery": "Pebble Time"
+  },
+  {
+    "slug": "dyson-v8-absolute",
+    "category": "appliances",
+    "brand": "Dyson",
+    "model": "V8 Absolute",
+    "releaseYear": 2016,
+    "newPriceMxn": 10999,
+    "wikimediaQuery": "Dyson V8 vacuum cleaner"
+  },
+  {
+    "slug": "dyson-v10",
+    "category": "appliances",
+    "brand": "Dyson",
+    "model": "V10",
+    "releaseYear": 2018,
+    "newPriceMxn": 12999,
+    "wikimediaQuery": "Dyson V10 vacuum cleaner"
+  },
+  {
+    "slug": "dyson-supersonic",
+    "category": "appliances",
+    "brand": "Dyson",
+    "model": "Supersonic",
+    "releaseYear": 2016,
+    "newPriceMxn": 9999,
+    "wikimediaQuery": "Dyson Supersonic hair dryer"
+  },
+  {
+    "slug": "nespresso-vertuo-next",
+    "category": "appliances",
+    "brand": "Nespresso",
+    "model": "Vertuo Next",
+    "releaseYear": 2020,
+    "newPriceMxn": 3999,
+    "wikimediaQuery": "Nespresso Vertuo"
+  },
+  {
+    "slug": "kitchenaid-artisan-4-8-l",
+    "category": "appliances",
+    "brand": "KitchenAid",
+    "model": "Artisan 4.8 L",
+    "releaseYear": 2015,
+    "newPriceMxn": 10999,
+    "wikimediaQuery": "KitchenAid Artisan stand mixer"
+  },
+  {
+    "slug": "irobot-roomba-i7",
+    "category": "appliances",
+    "brand": "iRobot",
+    "model": "Roomba i7",
+    "releaseYear": 2018,
+    "newPriceMxn": 13999,
+    "wikimediaQuery": "iRobot Roomba i7"
+  },
+  {
+    "slug": "dyson-dc07",
+    "category": "appliances",
+    "brand": "Dyson",
+    "model": "DC07",
+    "releaseYear": 2004,
+    "newPriceMxn": 8999,
+    "wikimediaQuery": "Dyson DC07 vacuum cleaner"
+  },
+  {
+    "slug": "dyson-dc34",
+    "category": "appliances",
+    "brand": "Dyson",
+    "model": "DC34",
+    "releaseYear": 2010,
+    "newPriceMxn": 8999,
+    "wikimediaQuery": "Dyson DC34"
+  },
+  {
+    "slug": "dyson-airblade",
+    "category": "appliances",
+    "brand": "Dyson",
+    "model": "Airblade",
+    "releaseYear": 2006,
+    "newPriceMxn": 19999,
+    "wikimediaQuery": "Dyson Airblade"
+  },
+  {
+    "slug": "irobot-braava-jet",
+    "category": "appliances",
+    "brand": "iRobot",
+    "model": "Braava Jet",
+    "releaseYear": 2017,
+    "newPriceMxn": 6999,
+    "wikimediaQuery": "iRobot Braava Jet"
+  },
+  {
+    "slug": "thermomix-tm31",
+    "category": "appliances",
+    "brand": "Thermomix",
+    "model": "TM31",
+    "releaseYear": 2004,
+    "newPriceMxn": 19999,
+    "wikimediaQuery": "Thermomix TM31"
+  },
+  {
+    "slug": "vitamix-5200",
+    "category": "appliances",
+    "brand": "Vitamix",
+    "model": "5200",
+    "releaseYear": 2007,
+    "newPriceMxn": 11999,
+    "wikimediaQuery": "Vitamix 5200"
+  },
+  {
+    "slug": "vitamix-pro-750",
+    "category": "appliances",
+    "brand": "Vitamix",
+    "model": "Pro 750",
+    "releaseYear": 2013,
+    "newPriceMxn": 16999,
+    "wikimediaQuery": "Vitamix Pro 750"
+  },
+  {
+    "slug": "kenwood-chef",
+    "category": "appliances",
+    "brand": "Kenwood",
+    "model": "Chef",
+    "releaseYear": 2010,
+    "newPriceMxn": 9999,
+    "wikimediaQuery": "Kenwood Chef stand mixer"
+  },
+  {
+    "slug": "kenwood-cooking-chef",
+    "category": "appliances",
+    "brand": "Kenwood",
+    "model": "Cooking Chef",
+    "releaseYear": 2012,
+    "newPriceMxn": 24999,
+    "wikimediaQuery": "Kenwood Cooking Chef"
+  },
+  {
+    "slug": "philips-sonicare-3-series",
+    "category": "appliances",
+    "brand": "Philips",
+    "model": "Sonicare 3 Series",
+    "releaseYear": 2018,
+    "newPriceMxn": 1999,
+    "wikimediaQuery": "Philips Sonicare 3 Series"
+  },
+  {
+    "slug": "philips-sonicare-1100-series",
+    "category": "appliances",
+    "brand": "Philips",
+    "model": "Sonicare 1100 Series",
+    "releaseYear": 2020,
+    "newPriceMxn": 999,
+    "wikimediaQuery": "Philips Sonicare 1100 Series"
+  },
+  {
+    "slug": "nespresso-vertuo-pop",
+    "category": "appliances",
+    "brand": "Nespresso",
+    "model": "Vertuo Pop",
+    "releaseYear": 2021,
+    "newPriceMxn": 2299,
+    "wikimediaQuery": "Nespresso Vertuo Pop"
+  },
+  {
+    "slug": "philips-senseo",
+    "category": "appliances",
+    "brand": "Philips",
+    "model": "Senseo",
+    "releaseYear": 2012,
+    "newPriceMxn": 1799,
+    "wikimediaQuery": "Philips Senseo"
+  }
+]

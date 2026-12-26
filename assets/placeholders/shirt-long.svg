@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Camisa de manga larga">
+<rect width="400" height="400" fill="#F3F5F7"/>
+<path d="M168 78 L110 100 L52 300 L92 312 L128 190 L128 345 L272 345 L272 190 L308 312 L348 300 L290 100 L232 78 Q200 100 168 78 Z" fill="{{fill}}" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 124 L272 190 L272 345 L200 345 Z" fill="#0D1826" fill-opacity=".08"/>
+<path d="M168 78 L200 124 L176 120 L158 90 Z" fill="#0D1826" fill-opacity=".14" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232 78 L200 124 L224 120 L242 90 Z" fill="#0D1826" fill-opacity=".14" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 124 L200 345" fill="none" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200" cy="150" r="4" fill="#F3F5F7" fill-opacity=".85"/>
+<circle cx="200" cy="190" r="4" fill="#F3F5F7" fill-opacity=".85"/>
+<circle cx="200" cy="230" r="4" fill="#F3F5F7" fill-opacity=".85"/>
+<circle cx="200" cy="270" r="4" fill="#F3F5F7" fill-opacity=".85"/>
+<circle cx="200" cy="310" r="4" fill="#F3F5F7" fill-opacity=".85"/>
+<path d="M62 292 L100 304 M338 292 L300 304" fill="none" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="222" y="190" width="34" height="38" fill="none" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

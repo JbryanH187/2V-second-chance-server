@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Reloj inteligente">
+<rect width="400" height="400" fill="#F3F5F7"/>
+<path d="M168 40 L232 40 L240 110 L160 110 Z" fill="{{fill}}" fill-opacity=".75" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M168 360 L232 360 L240 290 L160 290 Z" fill="{{fill}}" fill-opacity=".75" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="130" y="106" width="140" height="188" rx="38" fill="{{fill}}" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="142" y="120" width="116" height="160" rx="28" fill="#0D1826" fill-opacity=".6"/>
+<path d="M200 150 L200 200 L228 216" fill="none" stroke="#F3F5F7" stroke-opacity=".8" stroke-width="5" stroke-linecap="round"/>
+<rect x="270" y="170" width="10" height="30" rx="4" fill="{{fill}}" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

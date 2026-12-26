@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Cámara">
+<rect width="400" height="400" fill="#F3F5F7"/>
+<path d="M72 150 L140 150 L156 124 L244 124 L260 150 L328 150 L328 296 L72 296 Z" fill="{{fill}}" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200" cy="222" r="62" fill="#0D1826" fill-opacity=".6" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200" cy="222" r="38" fill="#0D1826" fill-opacity=".6"/>
+<circle cx="188" cy="210" r="8" fill="#F3F5F7" fill-opacity=".6"/>
+<rect x="92" y="164" width="36" height="16" fill="#F3F5F7" fill-opacity=".7"/>
+<circle cx="300" cy="172" r="7" fill="#0D1826" fill-opacity=".4"/>
+</svg>

@@ -1,0 +1,865 @@
+{
+ "_comment": "Clothing templates for the 250-item seed. Only garments that the 28 curated photos can honestly illustrate. The generator picks the PHOTO first (balanced: shirts 10 each, jackets 8, hoodie 8), then one of the photo's templates by 'weight'; the listing's colour, sleeve and brand come from the photo (photoCuration), so the picture and the text cannot disagree. Photos with no visible label are 'Sin marca'. techFeatures use the generic ids upf50, vented, quick_dry, water_repellent (only water_repellent is left: no photo shows a technical fishing shirt). 'notes' are garment-specific wear notes, limited to what the picture does not contradict. kindQuota fixes the item count per kind (shirts are 70 %); at most 9 of a photo's items are published, so two copies of a picture never share 24 consecutive results.",
+ "colors": [
+  {
+   "name": "Azul marino",
+   "hex": "#1C3E64",
+   "family": "sea"
+  },
+  {
+   "name": "Cobalto",
+   "hex": "#025E91",
+   "family": "sea"
+  },
+  {
+   "name": "Azul cielo",
+   "hex": "#B1D4E6",
+   "family": "sea"
+  },
+  {
+   "name": "Verde pino",
+   "hex": "#143B38",
+   "family": "sea"
+  },
+  {
+   "name": "Verde oliva",
+   "hex": "#687036",
+   "family": "desert"
+  },
+  {
+   "name": "Khaki",
+   "hex": "#F2D1B9",
+   "family": "desert"
+  },
+  {
+   "name": "Café",
+   "hex": "#615545",
+   "family": "desert"
+  },
+  {
+   "name": "Guinda",
+   "hex": "#840116",
+   "family": "sunset"
+  },
+  {
+   "name": "Naranja",
+   "hex": "#F6873E",
+   "family": "sunset"
+  },
+  {
+   "name": "Terracota",
+   "hex": "#D85C3A",
+   "family": "sunset"
+  },
+  {
+   "name": "Blanco hueso",
+   "hex": "#F6F4F1",
+   "family": "neutral"
+  },
+  {
+   "name": "Gris plomo",
+   "hex": "#61646E",
+   "family": "neutral"
+  },
+  {
+   "name": "Negro",
+   "hex": "#363435",
+   "family": "neutral"
+  }
+ ],
+ "sizeWeights": {
+  "XS": 3,
+  "S": 18,
+  "M": 32,
+  "L": 30,
+  "XL": 14,
+  "XXL": 3
+ },
+ "kindQuota": {
+  "shirt": 176,
+  "jacket": 66,
+  "hoodie": 8
+ },
+ "photoTypes": {
+  "oxford": {
+   "queries": [
+    "oxford shirt",
+    "button-down shirt",
+    "dress shirt blue",
+    "men's shirt"
+   ],
+   "titleMatch": "shirt|camisa",
+   "label": "camisa Oxford",
+   "reject": "protest|rally|president|minister|senator|election|concert|festival|wedding|soldier|army|military|police|nude|bikini|lingerie|child|kids?\\b|baby|\\bboys?\\b|\\bgirls?\\b|factory|production|rmg|fitting|\\blabel\\b|cosplay|costume|stage|dance|actor|actress"
+  },
+  "denim": {
+   "queries": [
+    "denim shirt",
+    "chambray shirt",
+    "jean shirt",
+    "western shirt"
+   ],
+   "titleMatch": "shirt|camisa",
+   "label": "camisa de franela gruesa",
+   "reject": "protest|rally|president|minister|senator|election|concert|festival|wedding|soldier|army|military|police|nude|bikini|lingerie|child|kids?\\b|baby|\\bboys?\\b|\\bgirls?\\b|factory|production|rmg|fitting|\\blabel\\b|cosplay|costume|stage|dance|actor|actress"
+  },
+  "guayabera": {
+   "queries": [
+    "guayabera",
+    "guayabera shirt",
+    "camisa guayabera"
+   ],
+   "titleMatch": "guayabera",
+   "label": "guayabera",
+   "reject": "protest|rally|president|minister|senator|election|concert|festival|wedding|soldier|army|military|police|nude|bikini|lingerie|child|kids?\\b|baby|\\bboys?\\b|\\bgirls?\\b|factory|production|rmg|fitting|\\blabel\\b|cosplay|costume|stage|dance|actor|actress"
+  },
+  "flannel": {
+   "queries": [
+    "flannel shirt",
+    "plaid shirt",
+    "checked shirt",
+    "camisa de cuadros"
+   ],
+   "titleMatch": "shirt|camisa",
+   "label": "camisa de cuadros",
+   "reject": "protest|rally|president|minister|senator|election|concert|festival|wedding|soldier|army|military|police|nude|bikini|lingerie|child|kids?\\b|baby|\\bboys?\\b|\\bgirls?\\b|factory|production|rmg|fitting|\\blabel\\b|cosplay|costume|stage|dance|actor|actress"
+  },
+  "jacket": {
+   "queries": [
+    "windbreaker jacket",
+    "denim jacket",
+    "light jacket",
+    "coach jacket"
+   ],
+   "titleMatch": "jacket|windbreaker|chamarra",
+   "label": "chamarra ligera",
+   "reject": "protest|rally|president|minister|senator|election|concert|festival|wedding|soldier|army|military|police|nude|bikini|lingerie|child|kids?\\b|baby|\\bboys?\\b|\\bgirls?\\b|factory|production|rmg|fitting|\\blabel\\b|cosplay|costume|stage|dance|actor|actress"
+  },
+  "hoodie": {
+   "queries": [
+    "hoodie",
+    "hooded sweatshirt",
+    "zip hoodie",
+    "sweatshirt"
+   ],
+   "titleMatch": "hoodie|sweatshirt|sudadera",
+   "label": "sudadera",
+   "reject": "protest|rally|president|minister|senator|election|concert|festival|wedding|soldier|army|military|police|nude|bikini|lingerie|child|kids?\\b|baby|\\bboys?\\b|\\bgirls?\\b|factory|production|rmg|fitting|\\blabel\\b|cosplay|costume|stage|dance|actor|actress"
+  },
+  "shirt": {
+   "label": "camisa de manga larga"
+  },
+  "utility": {
+   "label": "camisa utilitaria"
+  },
+  "denim-jacket": {
+   "label": "chamarra de mezclilla"
+  },
+  "field-jacket": {
+   "label": "chamarra tipo field jacket"
+  }
+ },
+ "wearNotes": {
+  "like_new": [
+   "Sin pilling ni manchas; se lavó en frío y se secó colgada.",
+   "Costuras firmes y sin hilos sueltos.",
+   "Cuello y puños sin desgaste.",
+   "Se usó pocas veces; sin decoloración en los dobleces.",
+   "Conserva el botón de repuesto.",
+   "Lavada y planchada antes de enviarla, sin olor a guardado.",
+   "Etiqueta de composición intacta, la de marca está recortada para no rozar.",
+   "Color parejo, sin marcas de percha en los hombros."
+  ],
+  "very_good": [
+   "Pilling leve en las axilas y en los puños, casi imperceptible.",
+   "Lavada en frío; el color se mantiene parejo.",
+   "Incluye botón de repuesto.",
+   "Sin manchas ni roturas; el cuello conserva su forma.",
+   "Etiqueta recortada, sin otra señal de uso.",
+   "Un leve brillo por la plancha en el cuello, nada que se note puesta.",
+   "Costuras en buen estado; un hilo suelto ya fue rematado.",
+   "Ligera pérdida de rigidez en el cuello por los lavados."
+  ],
+  "good": [
+   "Pilling visible en los puños y en los costados.",
+   "Cuello con un desgaste leve del uso diario.",
+   "Decoloración suave en los hombros por el sol.",
+   "Dobladillo reforzado con una costura bien hecha.",
+   "Sin manchas; se nota que tuvo varios lavados.",
+   "Incluye botón de repuesto.",
+   "Puños con roce evidente, sin roturas.",
+   "Se aprecia el uso: el color ya no es tan intenso como el original."
+  ]
+ },
+ "techNotes": {
+  "upf50": "Tela con protección solar UPF 50+.",
+  "vented": "Ventilación dorsal para mantenerla fresca.",
+  "quick_dry": "Seca rápido después de mojarse.",
+  "water_repellent": "Repele el agua; la repelencia aún funciona."
+ },
+ "closings": [
+  "Entrego en persona en {city} o por paquetería, como te acomode.",
+  "Pregunta lo que necesites antes de apartarla; contesto rápido.",
+  "La foto es de una prenda como esta, no de la que envío; el color y la talla son los indicados arriba.",
+  "Precio con margen para negociar dentro de lo razonable.",
+  "Puedes pasar a revisarla en {city} antes de decidir."
+ ],
+ "templates": [
+  {
+   "techFeatures": [],
+   "weight": 1,
+   "id": "oxford-ml",
+   "model": "Camisa Oxford manga larga",
+   "kind": "shirt-long",
+   "material": "Algodón Oxford",
+   "sleeve": "long",
+   "occasion": "city",
+   "fits": [
+    "men",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    650,
+    1600
+   ],
+   "notes": [
+    "Los puños abotonan bien y no tienen deshilachado.",
+    "Mangas largas sin manchas en los codos."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 1,
+   "id": "vestir-puno-doble",
+   "model": "Camisa de vestir de puño doble",
+   "kind": "shirt-long",
+   "material": "Algodón",
+   "sleeve": "long",
+   "occasion": "city",
+   "fits": [
+    "men"
+   ],
+   "newPriceMxn": [
+    799,
+    2000
+   ],
+   "notes": [
+    "Los puños dobles conservan su forma; se cierran con mancuernillas (no incluidas)."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 3,
+   "id": "camisa-botones-ml",
+   "model": "Camisa de manga larga con botones",
+   "kind": "shirt-long",
+   "material": "Algodón",
+   "sleeve": "long",
+   "occasion": "city",
+   "fits": [
+    "men",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    599,
+    1500
+   ],
+   "notes": [
+    "Mangas largas sin manchas en los codos.",
+    "Botones completos y bien cosidos."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 3,
+   "id": "utilitaria-ml",
+   "model": "Camisa utilitaria de manga larga con bolsillos de solapa",
+   "kind": "shirt-long",
+   "material": "Algodón",
+   "sleeve": "long",
+   "occasion": "trail",
+   "fits": [
+    "men",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    799,
+    1800
+   ],
+   "notes": [
+    "Los bolsillos de solapa cierran bien y no tienen rotos.",
+    "Botones completos y bien cosidos."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 3,
+   "id": "lenador",
+   "model": "Camisa de franela gruesa de trabajo",
+   "kind": "shirt-long",
+   "material": "Franela gruesa",
+   "sleeve": "long",
+   "occasion": "trail",
+   "fits": [
+    "men",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    899,
+    2000
+   ],
+   "notes": [
+    "La franela está gruesa y abrigadora; los botones están completos."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 1,
+   "id": "franela-cuadros",
+   "model": "Camisa de franela a cuadros",
+   "kind": "shirt-long",
+   "material": "Franela de algodón",
+   "sleeve": "long",
+   "occasion": "trail",
+   "fits": [
+    "men",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    699,
+    1800
+   ],
+   "notes": [
+    "La franela está suave y el cuadro no se ha corrido."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 1,
+   "id": "cuadros-ml",
+   "model": "Camisa de cuadros manga larga",
+   "kind": "shirt-long",
+   "material": "Algodón",
+   "sleeve": "long",
+   "occasion": "ranch",
+   "fits": [
+    "men",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    599,
+    1400
+   ],
+   "notes": [
+    "El cuadro conserva el color y no se ha corrido."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 1,
+   "id": "pullover-ml",
+   "model": "Camisa tipo pullover de manga larga con media botonadura",
+   "kind": "shirt-long",
+   "material": "Lana",
+   "sleeve": "long",
+   "occasion": "trail",
+   "fits": [
+    "men",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    999,
+    2200
+   ],
+   "notes": [
+    "La media botonadura cierra bien y no tiene botones sueltos."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 1,
+   "id": "lino-ml",
+   "model": "Camisa de manga larga de lino y algodón",
+   "kind": "shirt-long",
+   "material": "Lino y algodón",
+   "sleeve": "long",
+   "occasion": "sea",
+   "fits": [
+    "men",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    899,
+    2200
+   ],
+   "notes": [
+    "El lino ya está suave y sin arrugas marcadas de más."
+   ]
+  },
+  {
+   "techFeatures": [
+    "water_repellent"
+   ],
+   "weight": 3,
+   "id": "rompevientos",
+   "model": "Chamarra rompevientos ligera con capucha",
+   "kind": "jacket",
+   "material": "Nailon",
+   "sleeve": "long",
+   "occasion": "trail",
+   "fits": [
+    "men",
+    "women",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    1299,
+    3200
+   ],
+   "notes": [
+    "La capucha conserva su forma.",
+    "Las costuras están firmes, sin hilos sueltos."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 1,
+   "id": "rompevientos-rayas",
+   "model": "Chamarra ligera de rayas con cuello",
+   "kind": "jacket",
+   "material": "Nailon",
+   "sleeve": "long",
+   "occasion": "city",
+   "fits": [
+    "men",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    1299,
+    2800
+   ],
+   "notes": [
+    "El cierre corre sin atorarse.",
+    "Las rayas y el estampado están completos, sin despegarse."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 2,
+   "id": "chamarra-mezclilla",
+   "model": "Chamarra de mezclilla",
+   "kind": "jacket",
+   "material": "Mezclilla",
+   "sleeve": "long",
+   "occasion": "ranch",
+   "fits": [
+    "men",
+    "women",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    1299,
+    2800
+   ],
+   "notes": [
+    "Los botones están completos y firmes.",
+    "La mezclilla conserva su forma en codos y cuello."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 1,
+   "id": "mezclilla-combinada",
+   "model": "Chamarra de mezclilla con mangas de tela y cierre",
+   "kind": "jacket",
+   "material": "Mezclilla y tela",
+   "sleeve": "long",
+   "occasion": "city",
+   "fits": [
+    "women"
+   ],
+   "newPriceMxn": [
+    999,
+    2200
+   ],
+   "notes": [
+    "El cierre corre sin atorarse.",
+    "Los bolsillos de parche están firmes."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 1,
+   "id": "field-jacket",
+   "model": "Chamarra tipo field jacket con capucha",
+   "kind": "jacket",
+   "material": "Algodón",
+   "sleeve": "long",
+   "occasion": "trail",
+   "fits": [
+    "men",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    1599,
+    3400
+   ],
+   "notes": [
+    "Los bolsillos y los botones están completos.",
+    "La capucha conserva su forma."
+   ]
+  },
+  {
+   "techFeatures": [],
+   "weight": 1,
+   "id": "sudadera-capucha",
+   "model": "Sudadera con capucha y estampado",
+   "kind": "hoodie",
+   "material": "Algodón y poliéster",
+   "sleeve": "long",
+   "occasion": "city",
+   "fits": [
+    "men",
+    "women",
+    "unisex"
+   ],
+   "newPriceMxn": [
+    799,
+    2000
+   ],
+   "notes": [
+    "La capucha conserva su forma y los cordones están completos.",
+    "El estampado no está cuarteado ni despegado."
+   ]
+  }
+ ],
+ "photoCuration": {
+  "(US) SHIRT, FLANNEL, OD, COAT STYLE - Chemise américaine, 2002.2165(2).jpg": {
+   "type": "flannel",
+   "color": "Verde oliva",
+   "sleeve": "long",
+   "templates": [
+    "lenador"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Bias yoke flannel shirt back.jpg": {
+   "type": "flannel",
+   "color": "Gris plomo",
+   "sleeve": "long",
+   "templates": [
+    "franela-cuadros",
+    "cuadros-ml",
+    "lenador"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Guayabera pleats.jpg": {
+   "type": "guayabera",
+   "color": "Verde oliva",
+   "templates": [],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Hoodie m7agar.jpg": {
+   "type": "hoodie",
+   "color": "Negro",
+   "sleeve": "long",
+   "templates": [
+    "sudadera-capucha"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Windbreaker Jacket, Hood Outside Transparency.png": {
+   "type": "jacket",
+   "color": "Gris plomo",
+   "sleeve": "long",
+   "templates": [
+    "rompevientos"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Windbreaker Jacket, Hood Outside.jpg": {
+   "type": "jacket",
+   "color": "Verde oliva",
+   "sleeve": "long",
+   "templates": [
+    "rompevientos"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Windbreaker Jacket, Hood Stowed.jpg": {
+   "type": "jacket",
+   "color": "Gris plomo",
+   "sleeve": "long",
+   "templates": [
+    "rompevientos"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Camisade puño doble.jpg": {
+   "type": "oxford",
+   "color": "Blanco hueso",
+   "sleeve": "long",
+   "templates": [
+    "vestir-puno-doble"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Banana Republic Button-Down Shirt 4 2019-03-21.jpg": {
+   "type": "oxford",
+   "color": "Azul marino",
+   "sleeve": "long",
+   "templates": [
+    "oxford-ml"
+   ],
+   "brands": [
+    "Banana Republic"
+   ]
+  },
+  "Banana Republic Button-Down Shirt 1 2019-03-21.jpg": {
+   "type": "oxford",
+   "color": "Azul marino",
+   "sleeve": "long",
+   "templates": [
+    "oxford-ml"
+   ],
+   "brands": [
+    "Banana Republic"
+   ]
+  },
+  "Zwart geruit overhemd, “Jeroen van Tuyl”, objectnr 89868-C.JPG": {
+   "pin": true,
+   "type": "shirt",
+   "color": "Negro",
+   "sleeve": "long",
+   "templates": [
+    "camisa-botones-ml"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Lichtblauw overhemd uniform “RET”, objectnr 64629-5.JPG": {
+   "pin": true,
+   "type": "shirt",
+   "color": "Azul cielo",
+   "sleeve": "long",
+   "templates": [
+    "camisa-botones-ml"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Overhemd, KL Koninklijke Landmacht - Vrijheidsmuseum Groesbeek 3.1.101.jpg": {
+   "pin": true,
+   "type": "utility",
+   "color": "Verde oliva",
+   "sleeve": "long",
+   "templates": [
+    "utilitaria-ml"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Overhemd officier, khaki - Vrijheidsmuseum Groesbeek 3.1.202.jpg": {
+   "pin": true,
+   "type": "utility",
+   "color": "Café",
+   "sleeve": "long",
+   "templates": [
+    "utilitaria-ml"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Overhemd, DT, Koninklijke Landmacht NLD - Vrijheidsmuseum Groesbeek 3.1.454.jpg": {
+   "pin": true,
+   "type": "utility",
+   "color": "Verde oliva",
+   "sleeve": "long",
+   "templates": [
+    "utilitaria-ml"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Overhemd - Vrijheidsmuseum Groesbeek 3.2.189.jpg": {
+   "pin": true,
+   "type": "shirt",
+   "color": "Azul cielo",
+   "sleeve": "long",
+   "templates": [
+    "camisa-botones-ml"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Overhemd - Vrijheidsmuseum Groesbeek 3.2.273.jpg": {
+   "pin": true,
+   "type": "shirt",
+   "color": "Blanco hueso",
+   "sleeve": "long",
+   "templates": [
+    "camisa-botones-ml"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Overhemd, behorend bij 3.2.275 - Vrijheidsmuseum Groesbeek 3.2.277.jpg": {
+   "pin": true,
+   "type": "shirt",
+   "color": "Blanco hueso",
+   "sleeve": "long",
+   "templates": [
+    "camisa-botones-ml"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Overhemd, Koninklijke Landmacht - Vrijheidsmuseum Groesbeek 3.5.34.jpg": {
+   "pin": true,
+   "type": "utility",
+   "color": "Khaki",
+   "sleeve": "long",
+   "templates": [
+    "utilitaria-ml"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Overhemd, wol, bruine knoopjes - Vrijheidsmuseum Groesbeek 3.1.247.jpg": {
+   "pin": true,
+   "type": "flannel",
+   "color": "Verde oliva",
+   "sleeve": "long",
+   "templates": [
+    "lenador"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Brits model groenkleurig overhemd - Airborne Museum Hartenstein 16E114-1.jpg": {
+   "pin": true,
+   "type": "utility",
+   "color": "Verde oliva",
+   "sleeve": "long",
+   "templates": [
+    "pullover-ml"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Brits model khaki overhemd - Airborne Museum Hartenstein 16E168-1.jpg": {
+   "pin": true,
+   "type": "shirt",
+   "color": "Khaki",
+   "sleeve": "long",
+   "templates": [
+    "lino-ml"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Blauw denim jasje, objectnr 68398.JPG": {
+   "pin": true,
+   "type": "denim-jacket",
+   "color": "Azul marino",
+   "sleeve": "long",
+   "templates": [
+    "mezclilla-combinada"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Levi´s spijkerjack, kort jasje met lange mouwen van lichtblauwe denim, met slijtplekken en reparatie aan kraag, objectnr 24444.JPG": {
+   "pin": true,
+   "type": "denim-jacket",
+   "color": "Azul marino",
+   "sleeve": "long",
+   "templates": [
+    "chamarra-mezclilla"
+   ],
+   "brands": [
+    "Levi's"
+   ]
+  },
+  "1980s blue denim jacket, Finland – 01.jpg": {
+   "pin": true,
+   "type": "denim-jacket",
+   "color": "Azul cielo",
+   "sleeve": "long",
+   "templates": [
+    "chamarra-mezclilla"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "RL-67 1993 Windbreaker.jpg": {
+   "pin": true,
+   "type": "jacket",
+   "color": "Azul marino",
+   "sleeve": "long",
+   "templates": [
+    "rompevientos-rayas"
+   ],
+   "brands": [
+    "Ralph Lauren"
+   ]
+  },
+  "\"Wikipedia\" Windbreaker.webp": {
+   "pin": true,
+   "type": "jacket",
+   "color": "Negro",
+   "sleeve": "long",
+   "templates": [
+    "rompevientos"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  },
+  "Field Jacket- Ira UNI13467.jpg": {
+   "pin": true,
+   "type": "field-jacket",
+   "color": "Verde oliva",
+   "sleeve": "long",
+   "templates": [
+    "field-jacket"
+   ],
+   "brands": [
+    "Sin marca"
+   ]
+  }
+ },
+ "_photoCuration": "Photos kept after a manual visual review. 'type' is the garment group (manifest key clothing-<type>); 'color' is the real garment colour name (colors[].name) and decides the family; 'sleeve' (when known) restricts the photo to templates with that sleeve; 'templates' lists the template ids the photo can illustrate ([] keeps the photo in the manifest but unused: the guayabera is a pocket close-up that shows no sleeve); 'brands' is the label visible in the picture or its Commons title, otherwise 'Sin marca'. 'pin': true means the exact Commons title is fetched by tools/images --set=clothing (no search). The pale shirt 3.2.277 is listed as Blanco hueso, not Gris plomo, because the palette's grey is a dark grey. Photos not listed here are dropped.",
+ "_photoExcluded": "Deliberately excluded from the Wikimedia candidates (333 with a valid licence were reviewed one by one): two Nazi garments (a brown shirt with an armband and an NSB black shirt), garments with unit patches, and photos with measuring rulers."
+}

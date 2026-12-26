@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Consola">
+<rect width="400" height="400" fill="#F3F5F7"/>
+<path d="M110 130 L290 130 Q340 130 352 200 Q362 270 330 290 Q300 300 280 262 L260 230 L140 230 L120 262 Q100 300 70 290 Q38 270 48 200 Q60 130 110 130 Z" fill="{{fill}}" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="178" r="16" fill="#0D1826" fill-opacity=".4"/>
+<circle cx="270" cy="198" r="16" fill="#0D1826" fill-opacity=".4"/>
+<path d="M176 168 L176 192 M164 180 L188 180" fill="none" stroke="#F3F5F7" stroke-opacity=".8" stroke-width="4"/>
+<circle cx="316" cy="170" r="5" fill="#F3F5F7" fill-opacity=".8"/>
+<circle cx="330" cy="186" r="5" fill="#F3F5F7" fill-opacity=".8"/>
+</svg>

@@ -1,0 +1,224 @@
+{
+  "_comment": "Honest wear phrases in Mexican Spanish for the refurbished listings. Keys: grade -> generic[] and per-category lists. Never says 'nuevo' or 'sellado'. {battery} is a placeholder the generator fills with a grade-appropriate percentage.",
+  "grades": {
+    "like_new": {
+      "label": "Como nuevo",
+      "generic": [
+        "Sin marcas visibles a simple vista; con luz rasante se aprecia alguna microraya mínima.",
+        "Funciona al 100 %, sin fallas de ningún tipo.",
+        "Incluye cargador original, sin caja original.",
+        "Incluye caja genérica y cable adicional, el cargador es compatible.",
+        "Probado a fondo antes de publicarlo: todo en orden.",
+        "Marcas de uso casi imperceptibles en los bordes.",
+        "Usado pocos meses, siempre con funda.",
+        "Limpieza profunda y desinfección previa a la entrega.",
+        "Sin golpes ni abolladuras; solo se nota que tuvo un dueño anterior por un leve brillo en las zonas de contacto.",
+        "Restablecido de fábrica y listo para configurar desde cero.",
+        "Sin caja original, viene en empaque seguro para envío.",
+        "Un par de motas mínimas en el acabado, solo visibles de cerca.",
+        "Revisado por mí: sin pixeles muertos, sin manchas ni ruidos raros.",
+        "Se vende por cambio a un modelo más reciente; estuvo siempre bien cuidado.",
+        "Acabado en muy buen estado, con un desgaste mínimo en la parte inferior.",
+        "Incluye accesorios básicos; no trae manuales ni caja original.",
+        "Estética casi impecable, aunque con signos leves de uso normal.",
+        "Garantía de mi parte por 7 días contra fallas de funcionamiento."
+      ],
+      "phones": [
+        "Batería al {battery} %.",
+        "Pantalla sin rayones profundos; con protector de cristal que se incluye.",
+        "Microrayas en el marco, no visibles con la pantalla encendida.",
+        "Liberado, funciona con cualquier compañía.",
+        "Cámaras limpias, sin polvo dentro del lente."
+      ],
+      "laptops": [
+        "Teclado sin brillo en las teclas, trackpad en perfecto estado.",
+        "Batería con {battery} % de salud y ciclos bajos.",
+        "Pantalla sin manchas ni pixeles muertos.",
+        "Tapa sin abolladuras; un roce leve en la esquina trasera.",
+        "SSD con salud al 100 % y sistema recién instalado."
+      ],
+      "tablets": [
+        "Pantalla sin rayones, usada siempre con protector.",
+        "Batería al {battery} %, dura todo el día.",
+        "Marco sin golpes; marcas mínimas en la parte trasera.",
+        "Incluye funda de regalo."
+      ],
+      "consoles": [
+        "Lectura de discos y puertos probados; sin ruidos del ventilador.",
+        "Pasta térmica renovada, corre fría y silenciosa.",
+        "Incluye un control en excelente estado y cables HDMI y de corriente.",
+        "Sin baneos ni bloqueos de cuenta; lista para vincular a la tuya."
+      ],
+      "audio": [
+        "Almohadillas en muy buen estado, sin descascarar.",
+        "Sonido limpio en ambos lados, sin ruido ni distorsión.",
+        "Batería con autonomía cercana a la original.",
+        "Incluye estuche de transporte, cable USB-C y adaptador."
+      ],
+      "cameras": [
+        "Obturador con pocos disparos, contador a la mano para quien lo pida.",
+        "Sensor limpio, sin manchas de polvo.",
+        "Lente sin hongos ni rayones; incluye tapa y correa.",
+        "Incluye batería con buena carga y cargador compatible."
+      ],
+      "wearables": [
+        "Cristal sin rayones; correa con ligero desgaste normal.",
+        "Batería al {battery} %, dura varios días.",
+        "Sensores de ritmo cardíaco calibrados y funcionando.",
+        "Incluye base de carga original y una correa extra."
+      ],
+      "appliances": [
+        "Funciona perfecto; probado con varios ciclos antes de publicar.",
+        "Sin sarro ni residuos, limpiado por dentro.",
+        "Pequeños roces de uso en la base, solo estéticos.",
+        "Incluye accesorios principales; faltan los manuales."
+      ]
+    },
+    "very_good": {
+      "label": "Muy bueno",
+      "generic": [
+        "Marcas leves de uso normal en el cuerpo, ninguna afecta el funcionamiento.",
+        "Funciona perfecto; probé todas las funciones antes de publicar.",
+        "Rayones superficiales en la parte posterior, solo se notan a contraluz.",
+        "Incluye cargador genérico, sin caja original.",
+        "Desgaste visible en las esquinas, sin golpes ni abolladuras.",
+        "Se aprecia que fue usado, pero se conserva bien cuidado.",
+        "Algunos rozones en los bordes por traerlo en la mochila.",
+        "Sin caja ni manuales; viene con los accesorios esenciales.",
+        "Funciones al 100 %; la estética tiene detalles menores que se ven en las fotos.",
+        "Limpio y desinfectado, con el sistema restablecido.",
+        "Brillo ligero en zonas de contacto por el uso diario.",
+        "Un pequeño roce en un costado, del tamaño de una uña.",
+        "Incluye cable original; el adaptador de corriente es compatible.",
+        "Lo usé aproximadamente un año; siempre con protector.",
+        "Detalles estéticos menores, nada que afecte el uso diario.",
+        "Etiquetas y calcomanías originales ya desgastadas por el uso.",
+        "Garantía de mi parte por 7 días contra fallas de funcionamiento.",
+        "Las fotos son de un ejemplar del modelo; el tuyo puede tener marcas de uso distintas."
+      ],
+      "phones": [
+        "Batería al {battery} %, aguanta un día con uso normal.",
+        "Microrayas en la pantalla, no visibles con ella encendida.",
+        "Marco con pequeñas marcas de uso; trasera sin grietas.",
+        "Liberado de compañía, listo para usar con tu chip.",
+        "Face ID / huella funcionando sin problemas."
+      ],
+      "laptops": [
+        "Batería con {battery} % de salud; dura entre 4 y 6 horas.",
+        "Teclas con ligero brillo por el uso; todas responden bien.",
+        "Tapa con rayones leves y pequeña marca en una esquina.",
+        "Pantalla impecable, sin manchas ni pixeles muertos.",
+        "SSD con salud al {battery} %; sistema reinstalado y actualizado."
+      ],
+      "tablets": [
+        "Pantalla con microrayas, no visibles con ella encendida.",
+        "Batería al {battery} %; dura unas 7 horas de uso continuo.",
+        "Marcas en la parte trasera por apoyarla en superficies.",
+        "Funciona el lápiz táctil compatible (no incluido)."
+      ],
+      "consoles": [
+        "Carcasa con rayones leves; funciona sin ruidos ni sobrecalentamiento.",
+        "Incluye un control con desgaste ligero en los joysticks.",
+        "Cables originales; sin caja.",
+        "Disco duro con espacio libre y sin sectores dañados."
+      ],
+      "audio": [
+        "Almohadillas con desgaste visible, cómodas y sin descascarar.",
+        "Batería al {battery} %, autonomía algo menor a la original.",
+        "Se escucha limpio en ambos lados; sin cortes de Bluetooth.",
+        "Cable de carga genérico; sin estuche original."
+      ],
+      "cameras": [
+        "Cuerpo con marcas de uso; todos los botones y diales responden.",
+        "Obturador con uso moderado (contador disponible bajo petición).",
+        "Lente con polvo interno leve que no se nota en las fotos.",
+        "Batería al {battery} %; incluye cargador compatible, sin caja original."
+      ],
+      "wearables": [
+        "Cristal con microrayas; correa con desgaste normal.",
+        "Batería al {battery} %, dura 1 o 2 días.",
+        "Sensor de ritmo cardíaco y GPS funcionando.",
+        "Incluye cargador genérico; sin caja original."
+      ],
+      "appliances": [
+        "Rasguños leves en la carcasa; funciona sin ruidos extraños.",
+        "Probado con varios ciclos; sin fugas.",
+        "Incluye los accesorios básicos; falta el empaque original.",
+        "Marcas de uso en la base, solo estéticas."
+      ]
+    },
+    "good": {
+      "label": "Bueno",
+      "generic": [
+        "Desgaste visible: rayones y marcas de uso que se aprecian a simple vista.",
+        "Funciona bien, pero la estética muestra su edad.",
+        "Marcas en los bordes y esquinas por golpes leves; sin daños estructurales.",
+        "Incluye cargador genérico, sin caja original.",
+        "Rayones en la parte posterior y algunos rozones en los costados.",
+        "Ideal si buscas un equipo funcional a buen precio sin importar el aspecto.",
+        "Sin caja ni manuales; cable de carga compatible.",
+        "Las fotos muestran las marcas más notorias; revisa antes de comprar.",
+        "Decoloración ligera en las zonas de mayor contacto.",
+        "Abolladura pequeña en una esquina, sin afectar nada del interior.",
+        "Un tornillo cambiado en la tapa durante una limpieza interna.",
+        "Todo funciona; el desgaste es solo estético.",
+        "Etiquetas despegadas en la parte inferior y marcas de uso evidentes.",
+        "Siempre se usó con funda; aun así tiene marcas de uso del día a día.",
+        "Limpio, desinfectado y con el sistema restablecido.",
+        "Garantía de mi parte por 7 días contra fallas de funcionamiento.",
+        "Se usó diario durante varios años; la estética lo refleja.",
+        "Pequeñas manchas en la pintura que no se quitan con limpieza."
+      ],
+      "phones": [
+        "Batería al {battery} %: aguanta medio día con uso intenso.",
+        "Rayones visibles en la pantalla, no afectan el tacto.",
+        "Marco con golpes pequeños en las esquinas.",
+        "Trasera con una fisura fina que no afecta el funcionamiento.",
+        "Liberado; pantalla y cámaras funcionan sin errores."
+      ],
+      "laptops": [
+        "Batería con {battery} % de salud; dura de 2 a 3 horas.",
+        "Teclas con brillo evidente y algunas letras desgastadas.",
+        "Tapa con rayones y una abolladura leve en la esquina.",
+        "Pantalla con una marca tenue que solo se nota con fondo blanco.",
+        "Bisagras firmes; ventilador limpio y con pasta térmica renovada."
+      ],
+      "tablets": [
+        "Pantalla con rayones visibles; táctil funciona sin zonas muertas.",
+        "Batería al {battery} %; conviene tenerla cerca de un enchufe.",
+        "Esquina trasera con golpe leve y marco con pintura levantada.",
+        "Se incluye funda usada."
+      ],
+      "consoles": [
+        "Carcasa con rayones y marcas; funciona sin fallas.",
+        "El control incluido tiene desgaste en los gatillos y joysticks.",
+        "Ventilador algo ruidoso en juegos exigentes.",
+        "Cables genéricos; sin caja ni manuales."
+      ],
+      "audio": [
+        "Almohadillas desgastadas con la espuma expuesta; el sonido sigue bien.",
+        "Batería al {battery} %, autonomía reducida a la mitad.",
+        "Rayones en las diademas y marcas en las bocinas.",
+        "Cable de carga genérico; sin estuche."
+      ],
+      "cameras": [
+        "Cuerpo con desgaste en el agarre de hule y pintura gastada.",
+        "Obturador con uso alto; funciona con precisión.",
+        "Lente con polvo interno y un rayón superficial que no se nota en las fotos.",
+        "Batería al {battery} %; cargador compatible, sin caja."
+      ],
+      "wearables": [
+        "Cristal con rayones visibles; correa gastada, se puede reemplazar.",
+        "Batería al {battery} %, dura menos de un día.",
+        "Marco con marcas de uso; funciones y sensores operan bien.",
+        "Cargador genérico incluido; sin caja."
+      ],
+      "appliances": [
+        "Carcasa con rayones y alguna zona decolorada; funciona bien.",
+        "Probado sin fugas ni ruidos extraños; pide un buen descalcificado.",
+        "Faltan algunos accesorios menores; consulta antes de comprar.",
+        "Botones con desgaste en la serigrafía."
+      ]
+    }
+  }
+}

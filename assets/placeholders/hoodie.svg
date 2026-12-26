@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Sudadera con capucha">
+<rect width="400" height="400" fill="#F3F5F7"/>
+<path d="M168 78 L110 100 L52 300 L92 312 L128 190 L128 345 L272 345 L272 190 L308 312 L348 300 L290 100 L232 78 Q200 100 168 78 Z" fill="{{fill}}" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 124 L272 190 L272 345 L200 345 Z" fill="#0D1826" fill-opacity=".08"/>
+<path d="M168 78 Q200 30 232 78 Q200 118 168 78 Z" fill="#0D1826" fill-opacity=".18" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M184 108 L180 160 M216 108 L220 160" fill="none" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 260 L250 260 L266 330 L134 330 Z" fill="#0D1826" fill-opacity=".1" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 292 L100 304 M338 292 L300 304 M128 335 L272 335" fill="none" stroke="#0D1826" stroke-opacity=".38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

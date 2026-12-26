@@ -1,0 +1,14 @@
+{
+  "name": "relevo-tools-images",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Image fetching tool for seed data (not a workspace; own lockfile).",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "relevo": "file:../..",
+    "sharp": "0.35.6"
+  }
+}
