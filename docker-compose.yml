@@ -1,0 +1,99 @@
+name: relevo
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-relevo}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-relevo}
+      POSTGRES_DB: ${POSTGRES_DB:-relevo}
+    ports:
+      - "${DB_PORT:-5440}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./infra/db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+
+  api:
+    build:
+      context: .
+      dockerfile: api/Dockerfile
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-relevo}:${POSTGRES_PASSWORD:-relevo}@db:5432/${POSTGRES_DB:-relevo}
+      JWT_SECRET: ${JWT_SECRET:-dev-only-secret}
+      # First start on an empty database seeds the 4 demo users and 1,000 items; "false" skips it.
+      SEED_ON_START: ${SEED_ON_START:-true}
+      PORT: "3000"
+      # The API writes the deadline when it reserves; the events worker below must use the same value.
+      RESERVATION_TTL_MS: ${RESERVATION_TTL_MS:-900000}
+    ports:
+      - "${API_PORT:-3000}:3000"
+    volumes:
+      # Photos uploaded by sellers survive a rebuild.
+      - uploads:/app/assets/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+      start_period: 15s
+
+  web:
+    build:
+      # The client lives in its own repository: Compose clones it and builds its Dockerfile.
+      # To try a local copy instead: WEB_CONTEXT=../2V-second-chance-client docker compose up --build
+      context: "${WEB_CONTEXT:-https://github.com/JbryanH187/2V-second-chance-client.git#main}"
+    ports:
+      - "${WEB_PORT:-8090}:80"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  # --- Optional event pipeline: docker compose --profile events up -d ---
+  # The core (db, api, web) never depends on these two.
+  rabbitmq:
+    image: rabbitmq:4-management-alpine
+    profiles: ["events"]
+    ports:
+      - "${RABBITMQ_PORT:-5672}:5672"
+      - "${RABBITMQ_UI_PORT:-15672}:15672" # management UI, guest/guest (dev only)
+    volumes:
+      - rabbitmqdata:/var/lib/rabbitmq
+    healthcheck:
+      # Not rabbitmq-diagnostics: it runs as root and, on a slow first start, creates the Erlang cookie before the
+      # broker does; the broker then cannot read it and never boots.
+      test: ["CMD", "nc", "-z", "127.0.0.1", "5672"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  events:
+    build:
+      context: .
+      dockerfile: api/Dockerfile
+    profiles: ["events"]
+    command: ["npm", "run", "events"]
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-relevo}:${POSTGRES_PASSWORD:-relevo}@db:5432/${POSTGRES_DB:-relevo}
+      RABBITMQ_URL: amqp://guest:guest@rabbitmq:5672
+      RESERVATION_TTL_MS: ${RESERVATION_TTL_MS:-900000}
+    depends_on:
+      db:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  uploads:
+  rabbitmqdata:
