@@ -1,0 +1,38 @@
+{
+  "name": "@relevo/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node --import tsx src/server.ts",
+    "start:container": "npm run migrate && npm run seed:on-start && npm run start",
+    "migrate": "tsx src/db/migrate.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "seed:users": "tsx src/db/seed-users.ts",
+    "seed:items": "tsx src/seed/seed-items.ts",
+    "seed:on-start": "tsx src/seed/seed-on-start.ts",
+    "events": "tsx src/events/main.ts"
+  },
+  "dependencies": {
+    "amqplib": "2.4.4",
+    "bcryptjs": "3.0.3",
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.6",
+    "jsonwebtoken": "9.0.3",
+    "pg": "8.23.1",
+    "reflect-metadata": "0.2.2",
+    "tsx": "4.23.16",
+    "typeorm": "1.1.4",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/jsonwebtoken": "9.0.10",
+    "@types/node": "22.20.8",
+    "@types/supertest": "7.2.1",
+    "supertest": "7.3.2",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}
